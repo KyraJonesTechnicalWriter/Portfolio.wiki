@@ -9,9 +9,8 @@
 * Trainings
 
 # About Me
-![Me](20220801_180040.jpg)
 I am 23 years old and am currently a student at Weber State University.
-
+<div align=center> <img src="https://github.com/KyraJonesTechnicalWriter/Portfolio/blob/main/20220801_180040.jpg" alt="Me!" height=500px> </div>
 ## Education
 
 ## Goals
