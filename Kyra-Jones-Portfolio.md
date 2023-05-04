@@ -9,6 +9,7 @@
 * Trainings
 
 # About Me
+
 I am 23 years old and am currently a student at Weber State University.
 
 ## Education
