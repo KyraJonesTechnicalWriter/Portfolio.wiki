@@ -39,5 +39,5 @@ When: | Where: | Degree:
 ## Internal Documentation
 
 ## Member-Facing Documentation
-[Adding Second Account to Bill Pay](Adding-Second-Bill-Pay-Account-Instructions.pdf)
+[Adding Second Account to Bill Pay](https://github.com/KyraJonesTechnicalWriter/Portfolio/blob/main/Adding%20Second%20Bill%20Pay%20Account%20Instructions.pdf)
 ## Trainings
