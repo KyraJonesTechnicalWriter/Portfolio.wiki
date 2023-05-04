@@ -12,7 +12,7 @@
 <img src="https://github.com/KyraJonesTechnicalWriter/Portfolio/blob/main/20220801_180040%20(2).jpg" alt="Me!" height=150px align=right>
 Hello! I'm 23-yeras old and a full-time student at Weber State University. My major is English with an emphasis on Technical and Professional Writing and I am working on a Japanese minor as well. こんにちは！
 <br> <br>
-I'm also an aspiring Technical Writer. I worked at Cyprus Credit Union for about four years and during that time we underwent a core system change. I was one of the contact center leads who was in charge of familiarizing myself with the system and training my coworkers on it. While I was doing this, I discovered a love for technical documentation. I'm constantly working to grow my knowledge and improve my techniques so any feedback is always welcome!
+I'm also an aspiring Technical Writer. I worked at Cyprus Credit Union for about four years and during that time we underwent a core system change. I was one of the contact center leads who was in charge of learning the system and training my coworkers on it. While I was doing this, I discovered a love for technical documentation. At Cyprus, we were extremely limited with the systems we could use so I used Microsoft Word for all my documents. However, I'm constantly working to grow my knowledge and improve my techniques so I have done a lot of self-study. I am now familiar (albeit somewhat of a beginner) in various systems. See the [Systems Known](#systems-known)section below to see which ones.
 
 ## Jobs
 When: | Job Title: | Company:| Tasks:
@@ -30,7 +30,7 @@ When: | Where: | Degree:
 ## Skills
 
 ## Systems Known
-
+dfasdf
 ## Contact Me!
 [kyramjones@gmail.com](mailto:kyramjones@gmail.com)
 
